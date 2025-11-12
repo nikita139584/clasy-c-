@@ -1,0 +1,14 @@
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\net10.0\ConsoleApp21.exe
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\net10.0\ConsoleApp21.deps.json
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\net10.0\ConsoleApp21.runtimeconfig.json
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\net10.0\ConsoleApp21.dll
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\bin\Debug\net10.0\ConsoleApp21.pdb
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.AssemblyInfoInputs.cache
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.AssemblyInfo.cs
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.csproj.CoreCompileInputs.cache
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.dll
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\refint\ConsoleApp21.dll
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.pdb
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ConsoleApp21.genruntimeconfig.cache
+C:\Users\stask\source\repos\ConsoleApp21\ConsoleApp21\obj\Debug\net10.0\ref\ConsoleApp21.dll
